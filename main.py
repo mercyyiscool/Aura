@@ -46,6 +46,7 @@ STARTUP_EXTENSIONS = (
     "afk",
     "automod",
     "confessions",
+    "vent",
     "suggestions",
     "spam67",
     "xpboost",
@@ -86,7 +87,7 @@ async def on_command_error(ctx, error):
         await ctx.send("You don't have permission to do that.")
         return
     if isinstance(error, commands.MissingRequiredArgument):
-        await ctx.send(f"Missing argument: `{error.param.name}`. Check `{ctx.prefix}help {ctx.command}`.")
+        await ctx.send(f"Missing argument: `{error.param.name}`. Check `{ctx.prefix}help {ctx.command}.")
         return
     log.exception("Unhandled command error", exc_info=error)
     try:
